@@ -2,7 +2,7 @@
 
 import { ReactNode } from "react";
 import { SessionProvider } from "next-auth/react";
-import { ToastProvider } from "@/components/ToastProvider";
+import { ToastProvider } from "@/app/components/ToastProvider";
 
 
 export default function ClientProviders({ children }: { children: ReactNode }) {

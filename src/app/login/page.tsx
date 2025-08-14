@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { signIn } from "next-auth/react";
 import { useRouter } from "next/navigation";
-import { useToast } from "@/components/ToastProvider";
+import { useToast } from "@/app/components/ToastProvider";
 
 export default function LoginPage() {
   const [username, setUsername] = useState("");

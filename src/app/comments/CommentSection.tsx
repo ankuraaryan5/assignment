@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { v4 as uuidv4 } from "uuid";
-import { useToast } from "@/components/ToastProvider";
+import { useToast } from "@/app/components/ToastProvider";
 
 interface Comment {
   id: string;
